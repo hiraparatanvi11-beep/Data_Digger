@@ -263,7 +263,4 @@ source D:/Data_Digger/Data_Digger.sql
 ## 👤 Author
 
 **Tanvi Hirapara**  
-Red & White Skill Education, SQL Project  
-GitHub: _your-github-link_
-
-<p align="center"><i>"Quality is our Motto — Shaping skills for scaling higher!"</i></p>
+GitHub: [hiraparatanvi11-beep/Data_Digger](https://github.com/hiraparatanvi11-beep/Data_Digger)
